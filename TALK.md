@@ -8,7 +8,7 @@
 
 Turning on Dependabot takes one file. Keeping up with what it opens is another matter. I read the dependency-bot
 configuration of the 3,000 most-starred GitHub repositories and followed 518,000 recent pull requests to see what
-happens to the 41,000 that bots opened. Only 36% of the repositories configure a bot, yet 45% receive bot PRs.
+happens to the 41,000 that bots opened. Only 35% of the repositories configure a bot, yet 45% receive bot PRs.
 Dependabot's pull requests are merged 45% of the time and Renovate's 78%; thousands sit open for over a month,
 and a quarter of active repositories merge almost none - including some of the most popular AI projects. The talk
 shows what separates the teams that keep up (grouping, cooldowns, schedules, auto-merge for safe updates, digest
